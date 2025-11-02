@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+*.png
+pokemon_dataset/
+pokemon_processed/
+.DS_Store
+
